@@ -1,0 +1,16 @@
+@import "tailwindcss";
+@theme {
+  --color-ivory: #F7F3EA; --color-champagne: #D8C6A5; --color-gold: #AA8956;
+  --color-sage: #929986; --color-graphite: #292823; --color-warm: #FFFEFA;
+  --font-display: "Cormorant Garamond", serif; --font-body: "Manrope", sans-serif; --font-script: "Pinyon Script", cursive;
+}
+html { scroll-behavior: auto }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth } }
+body {
+  margin: 0; color: var(--color-graphite); font-family: var(--font-body); line-height: 1.7; -webkit-font-smoothing: antialiased;
+  background: var(--color-ivory) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .45 0 0 0 0 .3 0 0 0 .08 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+:focus-visible { outline: 2px solid var(--color-gold); outline-offset: 3px }
+.btn { @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-gold px-7 py-3 text-xs font-medium uppercase tracking-[.18em] transition-colors hover:bg-gold hover:text-warm }
+.btn-fill { @apply border-graphite bg-graphite text-warm }
+.btn-sm { @apply min-h-9 px-4 py-2 }
